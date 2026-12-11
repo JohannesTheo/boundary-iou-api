@@ -1,3 +1,11 @@
+> [!NOTE]
+> **Fork notice (`robust-detection-baselines`):** Based on upstream `boundary-iou-api` (`37d2558`).
+> - Fixes `np.float` NumPy deprecation and handles missing `iscrowd` keys cleanly.
+> - Adds explicit `get_boundary` / `cpu_num` controls and helper to save COCO annotations with pre-computed boundaries.
+> - `setup.py`: uses `find_packages()` so non-editable wheel installs (`uv`/`pip`) include all subpackages.
+
+---
+
 # Boundary IoU API (Beta version)
 
 Bowen Cheng, Ross Girshick, Piotr Dollár, Alexander C. Berg, Alexander Kirillov
